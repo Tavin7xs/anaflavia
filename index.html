@@ -30,7 +30,7 @@ const CFG={
   NOME:"Larga de ser chata Ana Flávia",     // texto embaixo do buquê ("" = sem texto)
   PARTICULAS:32000,          // mais = flores mais definidas (no celular usa menos automaticamente)
   POEIRA:1800,               // partículas da nebulosa em órbita
-  MAX_ALTURA:1080,            // resolução interna máxima (menor = mais leve)
+  MAX_ALTURA:1280,            // resolução interna máxima (menor = mais leve)
   RASTRO_CAOS:38, RASTRO_FLOR:130, LIMPEZA:2,
   BRILHO_CAOS:1.2, BRILHO_FLOR:2.0,
   T_EXPLOSAO:1.6, T_ORGANIZAR:5.0, T_FLOR:22, T_DISSOLVER:2.2,
@@ -184,7 +184,7 @@ function init(){
   const st=document.getElementById('stars');st.width=iw;st.height=ih;const sx=st.getContext('2d');
   for(let i=0;i<1100;i++){const v=40+Math.random()*160;sx.fillStyle=`rgb(${v},${v},${Math.min(255,v+30)})`;sx.fillRect(Math.random()*iw,Math.random()*ih,1,1);}
   // partículas
-  N=innerWidth<700?Math.min(CFG.PARTICULAS,20000):CFG.PARTICULAS;ND=innerWidth<700?1000:CFG.POEIRA;
+  N=innerWidth<700?Math.min(CFG.PARTICULAS,28000):CFG.PARTICULAS;ND=innerWidth<700?1000:CFG.POEIRA;
   Fi=buildBouquet(N,S);N=L.x.length;
   const nf=FLOWERS.length;
   // tone/white por tipo (usa o id da flor)
